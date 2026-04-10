@@ -9,7 +9,7 @@ A production-ready **Model Context Protocol (MCP)** server that lets AI assistan
 
 ---
 
-## ✨ Features
+## Features
 
 | Tool | Description |
 |------|-------------|
@@ -25,7 +25,7 @@ A production-ready **Model Context Protocol (MCP)** server that lets AI assistan
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Technology | Purpose |
 |-----------|---------|
@@ -38,7 +38,7 @@ A production-ready **Model Context Protocol (MCP)** server that lets AI assistan
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 sqlMCP/
@@ -66,7 +66,7 @@ sqlMCP/
 
 ---
 
-## 🚀 Setup Instructions
+## Setup Instructions
 
 ### 1. Clone the Repository
 
@@ -140,7 +140,7 @@ GEMINI_MODEL=gemini-2.5-pro
 
 ---
 
-## ▶️ How to Run
+## How to Run
 
 ### Development Mode (MCP Inspector)
 
@@ -188,7 +188,7 @@ Close and reopen Claude Desktop. You should see the SQL Query Executor tools ava
 
 ---
 
-## 📝 Sample Queries
+## Sample Queries
 
 Once connected, try these queries in Claude Desktop:
 
@@ -208,35 +208,7 @@ Use run_sql_query: SELECT department, COUNT(*) as count, AVG(salary) as avg_sala
 Use explain_query to explain: SELECT name, salary FROM employees WHERE salary > (SELECT AVG(salary) FROM employees)
 ```
 
----
 
-## 🔍 Troubleshooting
-
-### MySQL Connection Refused
-- Ensure MySQL is running: `mysql -u root -p -e "SELECT 1"`
-- Check `.env` credentials match your MySQL setup
-- Verify the port (default: 3306)
-
-### "Only SELECT queries allowed"
-- The server intentionally blocks INSERT, UPDATE, DELETE, DROP, etc.
-- This is a safety feature — only read operations are permitted
-
-### Gemini API Errors
-- Verify your API key is valid at [Google AI Studio](https://aistudio.google.com/)
-- Check you have API quota remaining
-- Ensure `google-genai` is installed: `pip install google-genai`
-
-### MCP Tools Not Showing in Claude Desktop
-- Verify the config JSON path and syntax
-- Use absolute paths in the config
-- Point to the venv Python, not the system Python
-- Restart Claude Desktop after config changes
-
-### Import Errors
-- Make sure you activated the virtual environment
-- Run `pip install -r requirements.txt` again
-
----
 
 ## 📄 License
 
